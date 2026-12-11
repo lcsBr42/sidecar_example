@@ -6,6 +6,8 @@ Um projeto pequeno para entender o **padrão Sidecar** no Kubernetes.
 
 Uma API HTTP recebe uma string e devolve ela em **Base64**. A API não faz a conversão sozinha: ela chama um binário que um **contêiner sidecar** colocou numa pasta compartilhada.
 
+📝 Quer a versão longa? Leia o artigo original em [`docs/article.pt-BR.md`](docs/article.pt-BR.md), também publicado no Medium.
+
 ---
 
 ## O conceito de sidecar em 30 segundos

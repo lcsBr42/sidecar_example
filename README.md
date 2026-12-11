@@ -6,6 +6,8 @@ A tiny project to understand the **sidecar pattern** in Kubernetes.
 
 An HTTP API receives a string and returns it in **Base64**. The API doesn't encode anything itself: it calls a binary that a **sidecar container** put in a shared folder.
 
+📝 Want the long version? Read the original article (pt-BR) in [`docs/article.pt-BR.md`](docs/article.pt-BR.md), also posted on Medium.
+
 ---
 
 ## The sidecar concept in 30 seconds
