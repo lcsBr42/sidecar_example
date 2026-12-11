@@ -1,5 +1,7 @@
 # Sidecar Example (Kubernetes + Go)
 
+🇧🇷 [Leia em Português](README.pt-BR.md)
+
 A tiny project to understand the **sidecar pattern** in Kubernetes.
 
 An HTTP API receives a string and returns it in **Base64**. The API doesn't encode anything itself: it calls a binary that a **sidecar container** put in a shared folder.
